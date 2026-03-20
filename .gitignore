@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.csv
+*.log
+node_modules/
+backend/token.json
+.envbackend/token.json 
+.env 
